@@ -1,4 +1,4 @@
-![Dheeraj Sharma Banner](./banner.svg)
+![Dheeraj Sharma Banner](./gemini-svg.svg)
 
 ## 👋 Hello World, I'm Dheeraj Sharma!
 
